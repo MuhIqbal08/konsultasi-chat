@@ -17,11 +17,10 @@ Website ini dirancang untuk mempermudah komunikasi, konsultasi, dan transaksi pe
 
 ## ✨ Fitur Utama
 
-- **Autentikasi Pengguna** (Login/Register) untuk Pasien dan Dokter  
+- **Autentikasi Pengguna** (Login/Register) untuk Admin, Pasien, dan Dokter  
 - **Konsultasi Real-time** menggunakan **Socket.io** (chat langsung antara pasien dan dokter)  
-- **Manajemen Dokter & Spesialisasi** (data dokter, pengalaman, tarif konsultasi)  
+- **Manajemen Dokter & Spesialisasi** (data dokter, pengalaman)  
 - **Pembayaran Online** dengan **Midtrans**  
-- **Dashboard** untuk menampilkan data konsultasi dan transaksi  
 - **UI Responsif & Modern** dengan **Tailwind CSS**  
 
 ---
