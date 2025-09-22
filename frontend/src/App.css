@@ -1,0 +1,28 @@
+/*rgb(2, 2, 218) */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* :root {
+  --primary-color: #0202da;
+  --primary-color: #da0202;
+  --primary-color: #002215;
+  --primary-color: #00002b;
+  --primary-color: #a4a4ff;
+  --primary-color: #7cd3b3;
+  --primary-color: #010281;
+  --secondary-color: #fff
+} */
+
+/* Menghilangkan panah pada Chrome, Safari, Edge, dan Opera */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Menghilangkan panah pada Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
